@@ -1,0 +1,1 @@
+# shopifake-otel-collector
